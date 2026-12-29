@@ -1,0 +1,14 @@
+# 本地环境变量（ARK_API_KEY / ARK_MODEL 等），不要提交
+.env
+.env.*
+!.env.example
+
+# 抓取与构建的中间产物
+.build/
+site/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

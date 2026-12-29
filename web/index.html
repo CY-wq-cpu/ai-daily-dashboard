@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI 资讯每日看板：每天自动聚合国内外可信 AI 信息源，按三大主题分组，同事件合并去重、标题中译、每日速览。">
+<meta name="color-scheme" content="light">
+<title>AI 资讯每日看板</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231c1b19'/%3E%3Ctext x='32' y='44' font-size='30' font-family='Georgia,serif' fill='%23f6f3ec' text-anchor='middle'%3EAI%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#newsList">跳到资讯列表</a>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="brand">
+      <a class="brand-name" href="#/">AI 资讯每日看板</a>
+      <span class="brand-sub">每日自动汇总 · 国内外 AI 资讯聚合</span>
+    </div>
+    <nav class="nav" aria-label="主导航">
+      <a href="#/" class="nav-link" data-nav="today">今日</a>
+      <a href="#/archive" class="nav-link" data-nav="archive">归档</a>
+      <a href="#/fav" class="nav-link" data-nav="fav">收藏</a>
+    </nav>
+    <div class="masthead-date" id="headerDate"></div>
+  </div>
+</header>
+
+<main class="container">
+  <!-- ============ 日报视图（今日 / 指定日期 / 全部日期） ============ -->
+  <section id="view-daily" class="view">
+    <div id="summaryCard" class="summary-card">
+      <div class="summary-head">
+        <h2 class="summary-title">今日速览</h2>
+        <span class="summary-date" id="summaryDate"></span>
+      </div>
+      <ol id="summaryPoints" class="summary-points"></ol>
+      <p id="summaryEmpty" class="summary-empty" hidden>今日总结暂不可用</p>
+      <div class="summary-meta" id="summaryMeta"></div>
+    </div>
+
+    <div class="filter-bar" role="search" aria-label="筛选资讯">
+      <div class="search-box">
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        <input id="searchInput" type="search" placeholder="搜索标题，中英文均可" aria-label="搜索标题" autocomplete="off" spellcheck="false">
+        <button id="searchClear" class="search-clear" type="button" aria-label="清空搜索" hidden>&times;</button>
+      </div>
+      <div class="filter-row">
+        <div class="cat-tabs" id="categoryTabs" role="tablist" aria-label="主题筛选"></div>
+        <div class="filter-controls">
+          <select id="sourceSelect" aria-label="按来源筛选"></select>
+          <select id="dateSelect" aria-label="按日期筛选"></select>
+          <label class="toggle">
+            <input type="checkbox" id="hideRead">
+            <span class="toggle-box" aria-hidden="true"></span>
+            <span>隐藏已读</span>
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <div id="resultInfo" class="result-info" aria-live="polite"></div>
+    <div id="newsList" class="news-list"></div>
+  </section>
+
+  <!-- ============ 归档视图 ============ -->
+  <section id="view-archive" class="view" hidden>
+    <div class="page-head">
+      <h1 class="page-title">归档</h1>
+      <p class="page-desc">按日期回看历史日报与“今日速览”，点击日期进入当日看板。</p>
+    </div>
+    <ol id="archiveList" class="archive-list"></ol>
+    <div id="archiveEmpty" class="state-box" hidden>
+      <p class="state-title">暂无归档数据</p>
+      <p class="state-desc">每日数据会保存为 data/YYYY-MM-DD.json，首次运行后自动出现。</p>
+    </div>
+  </section>
+
+  <!-- ============ 收藏视图 ============ -->
+  <section id="view-fav" class="view" hidden>
+    <div class="page-head">
+      <h1 class="page-title">收藏</h1>
+      <p class="page-desc">收藏保存在当前浏览器本地（localStorage），换设备或清除浏览器数据不会同步。</p>
+    </div>
+    <div id="favList" class="news-list"></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <span>AI 资讯每日看板 · 每日北京时间 07:30 自动更新</span>
+    <span>标题与总结由豆包生成，点击标题跳转原文 · <a href="https://github.com/CY-wq-cpu/ai-daily-dashboard" target="_blank" rel="noopener noreferrer">GitHub 仓库</a></span>
+  </div>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+name: 每日抓取并发布看板
+
+on:
+  schedule:
+    # 每天北京时间 07:30（UTC 前一天 23:30）自动运行
+    - cron: "30 23 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "归档日期 YYYY-MM-DD（留空 = 北京时间今天；仅补抓当日 24h 窗口）"
+        required: false
+        default: ""
+
+# 提交 data/ 回仓库需要 contents:write；发布 GitHub Pages 需要 pages:write 与 id-token:write
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+# Pages 部署同一时间只允许一个，避免并发冲突；不要取消进行中的发布
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 安装 Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: 安装依赖
+        run: pip install -r requirements.txt
+
+      - name: 抓取最近 24 小时资讯
+        env:
+          TARGET_DATE: ${{ github.event.inputs.date }}
+        run: |
+          if [ -n "$TARGET_DATE" ]; then
+            python scripts/fetch_news.py --date "$TARGET_DATE"
+          else
+            python scripts/fetch_news.py
+          fi
+
+      - name: 翻译、分类、同事件合并、每日总结（豆包）
+        env:
+          ARK_API_KEY: ${{ secrets.ARK_API_KEY }}
+          ARK_MODEL: ${{ vars.ARK_MODEL }}
+          ARK_BASE_URL: ${{ vars.ARK_BASE_URL }}
+          TARGET_DATE: ${{ github.event.inputs.date }}
+        run: |
+          if [ -n "$TARGET_DATE" ]; then
+            python scripts/build_data.py --date "$TARGET_DATE"
+          else
+            python scripts/build_data.py
+          fi
+
+      - name: 保存抓取原始数据（排障用，7 天）
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: raw-items
+          path: .build/raw-*.json
+          if-no-files-found: ignore
+          retention-days: 7
+
+      - name: 提交当日数据到仓库
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "data/ 无变化，跳过提交"
+          else
+            git commit -m "chore(data): 更新 $(TZ=Asia/Shanghai date +%F) 日报"
+            git push
+          fi
+
+      - name: 组装静态站点（web/ + data/）
+        run: |
+          rm -rf site
+          mkdir -p site/data
+          cp web/index.html web/style.css web/app.js site/
+          cp data/*.json site/data/
+
+      - name: 配置 GitHub Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: 上传站点文件
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: 发布到 GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

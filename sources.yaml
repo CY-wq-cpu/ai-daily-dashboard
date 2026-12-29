@@ -1,0 +1,227 @@
+# AI 资讯每日看板 · 信息源清单
+# 增删来源只改本文件，不改主代码。
+# 字段说明：
+#   name    来源名称（展示在看板来源徽标与来源筛选中）
+#   group   来源分组（海外官方 / 海外科技媒体 / 开源与论文 / 中文科技媒体 / 国内云厂商）
+#   type    采集类型：rss（RSS/Atom 订阅） / api（接口） / web（网页解析）
+#   url     订阅地址或接口/页面地址
+#   lang    来源语言：en / zh（en 的标题会交给豆包翻译成中文）
+#   enabled 是否启用（false 则跳过不抓取）
+#   weight  权重，用于同事件挑选主条目与列表排序，默认 1.0
+# 说明：type 为 web / api 的来源，解析器按 url 域名自动匹配，可用地址见 README「加源」。
+
+# ==================== 海外官方 ====================
+- name: OpenAI News
+  group: 海外官方
+  type: rss
+  url: https://openai.com/news/rss.xml
+  lang: en
+  enabled: true
+  weight: 1.3
+
+- name: Anthropic News
+  group: 海外官方
+  type: web
+  url: https://www.anthropic.com/news
+  lang: en
+  enabled: true
+  weight: 1.3
+
+- name: Google DeepMind Blog
+  group: 海外官方
+  type: rss
+  url: https://deepmind.google/blog/rss.xml
+  lang: en
+  enabled: true
+  weight: 1.2
+
+- name: Google AI（The Keyword）
+  group: 海外官方
+  type: rss
+  url: https://blog.google/technology/ai/rss/
+  lang: en
+  enabled: true
+  weight: 1.2
+
+- name: Microsoft Azure Blog
+  group: 海外官方
+  type: rss
+  url: https://azure.microsoft.com/en-us/blog/feed/
+  lang: en
+  enabled: true
+  weight: 1.2
+
+- name: NVIDIA Blog（AI）
+  group: 海外官方
+  type: rss
+  url: https://blogs.nvidia.com/blog/category/generative-ai/feed/
+  lang: en
+  enabled: true
+  weight: 1.0
+
+- name: Hugging Face Blog
+  group: 海外官方
+  type: rss
+  url: https://huggingface.co/blog/feed.xml
+  lang: en
+  enabled: true
+  weight: 1.1
+
+- name: Mistral AI News
+  group: 海外官方
+  type: rss
+  url: https://mistral.ai/rss.xml
+  lang: en
+  enabled: true
+  weight: 1.1
+
+# ==================== 海外科技媒体 ====================
+- name: TechCrunch AI
+  group: 海外科技媒体
+  type: rss
+  url: https://techcrunch.com/category/artificial-intelligence/feed/
+  lang: en
+  enabled: true
+  weight: 1.1
+
+- name: The Verge AI
+  group: 海外科技媒体
+  type: rss
+  url: https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
+  lang: en
+  enabled: true
+  weight: 1.1
+
+# 原清单的 VentureBeat AI 分类 feed 已停更（最新条目停留在 2026-08），替换为同类海外科技媒体 Wired AI
+- name: Wired AI
+  group: 海外科技媒体
+  type: rss
+  url: https://www.wired.com/feed/tag/ai/latest/rss
+  lang: en
+  enabled: true
+  weight: 1.0
+
+- name: VentureBeat AI（feed 已停更，停用）
+  group: 海外科技媒体
+  type: rss
+  url: https://venturebeat.com/category/ai/feed/
+  lang: en
+  enabled: false
+  weight: 1.0
+
+- name: MIT Technology Review（AI）
+  group: 海外科技媒体
+  type: rss
+  url: https://www.technologyreview.com/topic/artificial-intelligence/feed
+  lang: en
+  enabled: true
+  weight: 1.0
+
+- name: Ars Technica AI
+  group: 海外科技媒体
+  type: rss
+  url: https://arstechnica.com/ai/feed/
+  lang: en
+  enabled: true
+  weight: 1.0
+
+# ==================== 开源与论文 ====================
+- name: GitHub Trending
+  group: 开源与论文
+  type: web
+  url: https://github.com/trending?since=daily
+  lang: en
+  enabled: true
+  weight: 0.9
+
+- name: Hugging Face Daily Papers
+  group: 开源与论文
+  type: api
+  url: https://huggingface.co/api/daily_papers
+  lang: en
+  enabled: true
+  weight: 0.9
+
+- name: arXiv（cs.AI / cs.CL / cs.LG）
+  group: 开源与论文
+  type: api
+  url: https://export.arxiv.org/api/query?search_query=cat:cs.AI+OR+cat:cs.CL+OR+cat:cs.LG&sortBy=submittedDate&sortOrder=descending&max_results=40
+  lang: en
+  enabled: true
+  weight: 0.8
+
+# ==================== 中文科技媒体 ====================
+# 原清单的机器之心官网已改为“数据服务”占位页，RSS 不可用，替换为同类中文科技媒体雷峰网
+- name: 雷峰网 AI
+  group: 中文科技媒体
+  type: rss
+  url: https://www.leiphone.com/feed
+  lang: zh
+  enabled: true
+  weight: 0.9
+
+- name: 机器之心（官网已不可用，停用）
+  group: 中文科技媒体
+  type: rss
+  url: https://www.jiqizhixin.com/rss
+  lang: zh
+  enabled: false
+  weight: 1.0
+
+- name: 量子位
+  group: 中文科技媒体
+  type: rss
+  url: https://www.qbitai.com/feed
+  lang: zh
+  enabled: true
+  weight: 1.0
+
+- name: 36氪
+  group: 中文科技媒体
+  type: rss
+  url: https://www.36kr.com/feed
+  lang: zh
+  enabled: true
+  weight: 1.0
+
+- name: InfoQ 中文
+  group: 中文科技媒体
+  type: rss
+  url: https://www.infoq.cn/feed
+  lang: zh
+  enabled: true
+  weight: 1.0
+
+- name: 新智元
+  group: 中文科技媒体
+  type: rss
+  url: https://www.aiera.com.cn/feed
+  lang: zh
+  enabled: true
+  weight: 0.9
+
+# ==================== 国内云厂商 ====================
+- name: 阿里云开发者社区（AI）
+  group: 国内云厂商
+  type: web
+  url: https://developer.aliyun.com/group/ai/
+  lang: zh
+  enabled: true
+  weight: 0.9
+
+# 原清单的火山引擎开发者社区为纯前端渲染页面，无 RSS 也无公开列表接口，替换为同类国内云厂商社区腾讯云开发者社区
+- name: 腾讯云开发者社区
+  group: 国内云厂商
+  type: web
+  url: https://cloud.tencent.com/developer
+  lang: zh
+  enabled: true
+  weight: 0.9
+
+- name: 火山引擎开发者社区（纯前端渲染无列表接口，停用）
+  group: 国内云厂商
+  type: web
+  url: https://developer.volcengine.com/
+  lang: zh
+  enabled: false
+  weight: 1.0
