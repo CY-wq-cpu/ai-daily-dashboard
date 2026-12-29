@@ -151,13 +151,22 @@
   weight: 0.8
 
 # ==================== 中文科技媒体 ====================
-# 原清单的机器之心官网已改为“数据服务”占位页，RSS 不可用，替换为同类中文科技媒体雷峰网
-- name: 雷峰网 AI
+# 原清单的机器之心官网已改为“数据服务”占位页，RSS 不可用；先替换为雷峰网，但实测 GitHub Actions 海外 runner 访问雷峰网返回 403（IP 限制），
+# 因此再替换为同类中文科技媒体爱范儿（ifanr，Actions 实测可达）
+- name: 爱范儿
+  group: 中文科技媒体
+  type: rss
+  url: https://www.ifanr.com/feed
+  lang: zh
+  enabled: true
+  weight: 1.0
+
+- name: 雷峰网 AI（Actions 海外 runner 访问返回 403，停用）
   group: 中文科技媒体
   type: rss
   url: https://www.leiphone.com/feed
   lang: zh
-  enabled: true
+  enabled: false
   weight: 0.9
 
 - name: 机器之心（官网已不可用，停用）

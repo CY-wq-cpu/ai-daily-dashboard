@@ -102,6 +102,7 @@ _EN_AI_WORDS = [
     "gemini", "deepmind", "llama", "mistral", "qwen", "deepseek", "kimi", "doubao",
     "agent", "agentic", "rag", "mcp", "transformer", "diffusion", "multimodal",
     "generative", "neural", "nlp", "fine-tuning", "embedding", "copilot", "cursor",
+    "codex", "openclaw", "aigc", "claude code",
     "hugging face", "inference", "chatbot", "reasoning model", "world model",
     "text-to-", "image generation", "voice clone", "aigc", "gpu", "nvidia",
 ]
@@ -117,6 +118,7 @@ _ZH_AI_WORDS = [
     "RAG", "MCP", "Agent", "Copilot", "Cursor", "AI编程", "AI应用", "AI眼镜",
     "AI手机", "AI搜索", "AI客服", "AI教育", "AI医疗", "AI芯片", "GPU", "智能驾驶",
     "机器人", "数字人", "提示词", "微调", "推理模型", "开源模型", "模型发布",
+    "智谱", "月之暗面", "MiniMax", "阶跃星辰", "百川智能", "零一万物",
 ]
 _ZH_AI_RE = re.compile("|".join(re.escape(w) for w in _ZH_AI_WORDS), re.IGNORECASE)
 
@@ -137,7 +139,7 @@ _AD_PROMO_RE = re.compile(
 
 # 综合类来源：先用 AI 关键词初筛，再交给豆包分类
 KEYWORD_FILTERED_HOSTS = (
-    "36kr.com", "infoq.cn", "leiphone.com", "developer.aliyun.com",
+    "36kr.com", "infoq.cn", "leiphone.com", "ifanr.com", "developer.aliyun.com",
     "cloud.tencent.com", "github.com/trending",
 )
 

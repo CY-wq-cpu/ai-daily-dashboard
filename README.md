@@ -99,22 +99,23 @@ python -m http.server 8765 --directory .
 
 ## 信息源（sources.yaml）
 
-当前启用 **23** 个源；另有 3 个停用源保留在清单中作记录。增删来源只改 `sources.yaml`，不改代码。
+当前启用 **23** 个源；另有 4 个停用源保留在清单中作记录。增删来源只改 `sources.yaml`，不改代码。
 
 | 分组 | 启用来源 |
 | --- | --- |
 | 海外官方（8） | OpenAI News、Anthropic News（网页解析）、Google DeepMind Blog、Google AI（The Keyword）、Microsoft Azure Blog、NVIDIA Blog（AI）、Hugging Face Blog、Mistral AI News |
 | 海外科技媒体（5） | TechCrunch AI、The Verge AI、Wired AI、MIT Technology Review（AI）、Ars Technica AI |
 | 开源与论文（3） | GitHub Trending（网页解析）、Hugging Face Daily Papers（接口）、arXiv cs.AI/cs.CL/cs.LG（接口） |
-| 中文科技媒体（5） | 雷峰网 AI、量子位、36氪、InfoQ 中文、新智元 |
+| 中文科技媒体（5） | 爱范儿（ifanr）、量子位、36氪、InfoQ 中文、新智元 |
 | 国内云厂商（2） | 阿里云开发者社区（AI，网页解析）、腾讯云开发者社区（网页解析） |
 
-**与原清单的 3 处替换**（原地址实测失效，清单中已置 `enabled: false` 留档）：
+**与原清单的 4 处替换**（原地址实测失效，清单中已置 `enabled: false` 留档）：
 
 | 原来源 | 实测问题 | 替换为 |
 | --- | --- | --- |
 | VentureBeat AI | 分类 feed 已停更（最新条目停留在 2026-08） | Wired AI（RSS） |
-| 机器之心 | 官网变为「数据服务」占位页，RSS 返回 HTML | 雷峰网 AI（RSS） |
+| 机器之心 | 官网变为「数据服务」占位页，RSS 返回 HTML | 爱范儿（RSS） |
+| 雷峰网 AI | 本机可抓，但 GitHub Actions 海外 runner 访问返回 403（IP 限制），日报里会天天缺这个源 | 爱范儿（RSS，Actions 实测可达） |
 | 火山引擎开发者社区 | 纯前端渲染，无 RSS 也无公开列表接口 | 腾讯云开发者社区（网页解析） |
 
 **字段说明**（`sources.yaml`）：
@@ -146,7 +147,7 @@ python -m http.server 8765 --directory .
 
 - **时间窗口**：抓取时刻往前 24 小时；来源未提供发布时间的条目按抓取时间近似，并标记 `published_estimated: true`（页面显示「约 HH:MM」并悬停提示）
 - **日期型来源**：Anthropic / 阿里云 / 腾讯云只给日期，按北京时间当天比较窗口，标记 `date_only: true`
-- **综合源初筛**：36氪、InfoQ、雷峰网、阿里云、腾讯云、GitHub Trending 这类综合/泛技术源会先用 AI 关键词初筛（仅看标题），官方 AI 源与 arXiv / HF 不过滤
+- **综合源初筛**：36氪、InfoQ、爱范儿、阿里云、腾讯云、GitHub Trending 这类综合/泛技术源会先用 AI 关键词初筛（仅看标题），官方 AI 源与 arXiv / HF 不过滤
 - **条数上限**：GitHub Trending 10、HF Daily Papers 6、arXiv 6（`config.PER_SOURCE_LIMIT`），避免刷屏
 - **URL 去重**：同一规范化 URL（去 `utm_*`、`spm`、`f`、`from` 等追踪参数）只保留一条
 
