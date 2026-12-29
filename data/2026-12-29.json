@@ -1,26 +1,48 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T17:16:25+08:00",
+  "generated_at": "2026-12-29T17:25:25+08:00",
   "summary": {
     "points": [
-      "OpenAI推出用iPhone直接开发App的新功能，可省去Mac。",
-      "Sand.ai开源视频模型MAGI-2，并放出全套代码与权重。",
-      "NVIDIA/warp登上GitHub Trending，是用于GPU加速仿真、机器人与机器学习的Python框架；网易LobsterAI报告显示，四季度算力消耗达一季度的397.1倍。",
-      "亚马逊云科技推出Assurance服务，可跨账户与AI智能体自动生成审计证据；阿里云百炼Token Plan兼容Cursor、Claude Code与Cline。",
-      "清华大学团队在《自然·通讯》发表文章，揭示大模型“共谋协助”风险。"
+      "OpenAI 为 Codex 推出新功能，可用 iPhone 直接开发 App，把 Mac 省了。",
+      "Claude Opus 5.6 实测可用 1.7 万行代码生成 3D 场景，并在 11 小时内不用视频模型做出雨夜赛车片。",
+      "Sand.ai 开源视频模型 MAGI-2，放出全套代码与权重。",
+      "阿里云百炼 Token Plan 兼容 Cursor、Claude Code 与 Cline 等第三方工具。",
+      "GitHub Trending 上有开源微信客户端 agent-wechat、零 API 费用的 Agent-Reach，以及把 PDF/Office 转为 LLM 可用格式的 MinerU。"
     ]
   },
   "stats": {
-    "total": 46,
+    "total": 54,
     "by_category": {
-      "大模型与产品发布": 5,
-      "开源工具与 Agent": 27,
-      "AI+云计算/企业落地": 14
+      "大模型与产品发布": 11,
+      "开源工具与 Agent": 30,
+      "AI+云计算/企业落地": 13
     }
   },
   "items": [
     {
       "id": "20261229-001",
+      "title_zh": "用Search坚持2027年新年决心的6种方法",
+      "title_original": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+      "source": "Google AI（The Keyword）",
+      "source_group": "海外官方",
+      "category": "大模型与产品发布",
+      "published_at": "2026-12-28T16:00:00Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261229-002",
+      "title_zh": "刚刚，Codex 要颠覆 iPhone 应用开发，实测发现苹果还留了一手",
+      "title_original": "刚刚，Codex 要颠覆 iPhone 应用开发，实测发现苹果还留了一手",
+      "url": "https://www.ifanr.com/1705161",
+      "source": "爱范儿",
+      "source_group": "中文科技媒体",
+      "category": "大模型与产品发布",
+      "published_at": "2026-12-29T09:15:40Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261229-003",
       "title_zh": "用iPhone直接开发App，OpenAI新功能把Mac省了",
       "title_original": "用iPhone直接开发App，OpenAI新功能把Mac省了",
       "url": "https://www.qbitai.com/2026/12/520014.html",
@@ -31,7 +53,29 @@
       "also_reported": []
     },
     {
-      "id": "20261229-002",
+      "id": "20261229-004",
+      "title_zh": "建议连夜卸载 Claude，这才叫 AI 安全",
+      "title_original": "建议连夜卸载 Claude，这才叫 AI 安全",
+      "url": "https://www.ifanr.com/1705064",
+      "source": "爱范儿",
+      "source_group": "中文科技媒体",
+      "category": "大模型与产品发布",
+      "published_at": "2026-12-29T02:07:36Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261229-005",
+      "title_zh": "一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频",
+      "title_original": "一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频",
+      "url": "https://www.ifanr.com/1704965",
+      "source": "爱范儿",
+      "source_group": "中文科技媒体",
+      "category": "大模型与产品发布",
+      "published_at": "2026-12-28T11:50:33Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261229-006",
       "title_zh": "谷歌全面封杀Gemini破解密码，P=NP不让证了？",
       "title_original": "谷歌全面封杀Gemini破解密码，P=NP不让证了？",
       "url": "https://aiera.com.cn/2026/12/29/other/admin/130114/%e8%b0%b7%e6%ad%8c%e5%85%a8%e9%9d%a2%e5%b0%81%e6%9d%80gemini%e7%a0%b4%e8%a7%a3%e5%af%86%e7%a0%81%ef%bc%8cpnp%e4%b8%8d%e8%ae%a9%e8%af%81%e4%ba%86%ef%bc%9f",
@@ -42,7 +86,7 @@
       "also_reported": []
     },
     {
-      "id": "20261229-003",
+      "id": "20261229-007",
       "title_zh": "Grok 4.8内部跑分曝光！反超GPT-6.2，马斯克杀回来了",
       "title_original": "Grok 4.8内部跑分曝光！反超GPT-6.2，马斯克杀回来了",
       "url": "https://aiera.com.cn/2026/12/29/other/admin/130061/grok-4-8%e5%86%85%e9%83%a8%e8%b7%91%e5%88%86%e6%9b%9d%e5%85%89%ef%bc%81%e5%8f%8d%e8%b6%85gpt-6-2%ef%bc%8c%e9%a9%ac%e6%96%af%e5%85%8b%e6%9d%80%e5%9b%9e%e6%9d%a5%e4%ba%86",
@@ -53,7 +97,7 @@
       "also_reported": []
     },
     {
-      "id": "20261229-004",
+      "id": "20261229-008",
       "title_zh": "Opus 5.6封神之作全网爆火！1.7万行代码，3D人在屏幕里「活」过来了",
       "title_original": "Opus 5.6封神之作全网爆火！1.7万行代码，3D人在屏幕里「活」过来了",
       "url": "https://aiera.com.cn/2026/12/29/other/admin/130028/opus-5-6%e5%b0%81%e7%a5%9e%e4%b9%8b%e4%bd%9c%e5%85%a8%e7%bd%91%e7%88%86%e7%81%ab%ef%bc%811-7%e4%b8%87%e8%a1%8c%e4%bb%a3%e7%a0%81%ef%bc%8c3d%e4%ba%ba%e5%9c%a8%e5%b1%8f%e5%b9%95%e9%87%8c%e3%80%8c",
@@ -64,7 +108,7 @@
       "also_reported": []
     },
     {
-      "id": "20261229-005",
+      "id": "20261229-009",
       "title_zh": "Opus 5.6写代码做出雨夜赛车片，11小时没用视频模型",
       "title_original": "Opus 5.6写代码做出雨夜赛车片，11小时没用视频模型",
       "url": "https://aiera.com.cn/2026/12/29/other/admin/129946/opus-5-6%e5%86%99%e4%bb%a3%e7%a0%81%e5%81%9a%e5%87%ba%e9%9b%a8%e5%a4%9c%e8%b5%9b%e8%bd%a6%e7%89%87%ef%bc%8c11%e5%b0%8f%e6%97%b6%e6%b2%a1%e7%94%a8%e8%a7%86%e9%a2%91%e6%a8%a1%e5%9e%8b",
@@ -75,7 +119,42 @@
       "also_reported": []
     },
     {
-      "id": "20261229-006",
+      "id": "20261229-010",
+      "title_zh": "阿里云百炼Token Plan第三方工具兼容详解：Cursor、Claude Code与Cline接入能力及使用边界",
+      "title_original": "阿里云百炼Token Plan第三方工具兼容详解：Cursor、Claude Code与Cline接入能力及使用边界",
+      "url": "https://developer.aliyun.com/article/1808270",
+      "source": "阿里云开发者社区（AI）",
+      "source_group": "国内云厂商",
+      "category": "大模型与产品发布",
+      "published_at": "2026-12-28T16:00:00Z",
+      "also_reported": [],
+      "date_only": true
+    },
+    {
+      "id": "20261229-011",
+      "title_zh": "阿里云自研大模型选型全景：文本、多模态、图像视频、语音与向量模型指南",
+      "title_original": "阿里云自研大模型选型全景：文本、多模态、图像视频、语音与向量模型指南",
+      "url": "https://developer.aliyun.com/article/1808266",
+      "source": "阿里云开发者社区（AI）",
+      "source_group": "国内云厂商",
+      "category": "大模型与产品发布",
+      "published_at": "2026-12-28T16:00:00Z",
+      "also_reported": [],
+      "date_only": true
+    },
+    {
+      "id": "20261229-012",
+      "title_zh": "我已准备好把收件箱交给AI",
+      "title_original": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "source": "The Verge AI",
+      "source_group": "海外科技媒体",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-28T13:00:00Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261229-013",
       "title_zh": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
       "title_original": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
       "url": "https://www.qbitai.com/2026/12/520025.html",
@@ -86,7 +165,7 @@
       "also_reported": []
     },
     {
-      "id": "20261229-007",
+      "id": "20261229-014",
       "title_zh": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
       "title_original": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
       "url": "https://www.qbitai.com/2026/12/519999.html",
@@ -97,7 +176,7 @@
       "also_reported": []
     },
     {
-      "id": "20261229-008",
+      "id": "20261229-015",
       "title_zh": "Jaeger 推出链路追踪 AI 辅助排障预览版",
       "title_original": "Jaeger 推出链路追踪 AI 辅助排障预览版",
       "url": "https://www.infoq.cn/article/IMRiOSXaUlWYczvxJGGc",
@@ -108,127 +187,127 @@
       "also_reported": []
     },
     {
-      "id": "20261229-009",
-      "title_zh": "0x0funky/agent-sprite-forge: Agent 技能把需求变成 2D 游戏美术：角色、动作、地图，如今还有可在浏览器中试玩的完整游戏",
+      "id": "20261229-016",
+      "title_zh": "0x0funky/agent-sprite-forge: 把请求变成2D游戏美术的Agent技能：角色、动作、地图，乃至浏览器可玩的完整游戏",
       "title_original": "0x0funky/agent-sprite-forge: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "source": "GitHub Trending",
       "source_group": "开源与论文",
       "category": "开源工具与 Agent",
-      "published_at": "2026-12-29T09:14:26Z",
-      "also_reported": [],
-      "published_estimated": true
-    },
-    {
-      "id": "20261229-010",
-      "title_zh": "Thysrael/Horizon: 你的个人 AI 新闻雷达，少噪音、多信号",
-      "title_original": "Thysrael/Horizon: 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "url": "https://github.com/Thysrael/Horizon",
-      "source": "GitHub Trending",
-      "source_group": "开源与论文",
-      "category": "开源工具与 Agent",
-      "published_at": "2026-12-29T09:14:26Z",
-      "also_reported": [],
-      "published_estimated": true
-    },
-    {
-      "id": "20261229-011",
-      "title_zh": "thisnick/agent-wechat: 面向桌面、CLI、API 与 AI Agent（OpenClaw）的开源微信客户端替代方案",
-      "title_original": "thisnick/agent-wechat: Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "source": "GitHub Trending",
-      "source_group": "开源与论文",
-      "category": "开源工具与 Agent",
-      "published_at": "2026-12-29T09:14:26Z",
-      "also_reported": [],
-      "published_estimated": true
-    },
-    {
-      "id": "20261229-012",
-      "title_zh": "BitterSecurity/Decepticon: 面向红队的自主黑客 Agent",
-      "title_original": "BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "source": "GitHub Trending",
-      "source_group": "开源与论文",
-      "category": "开源工具与 Agent",
-      "published_at": "2026-12-29T09:14:26Z",
-      "also_reported": [],
-      "published_estimated": true
-    },
-    {
-      "id": "20261229-013",
-      "title_zh": "NVIDIA/warp: 用于 GPU 加速仿真、机器人与机器学习的 Python 框架",
-      "title_original": "NVIDIA/warp: A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-      "url": "https://github.com/NVIDIA/warp",
-      "source": "GitHub Trending",
-      "source_group": "开源与论文",
-      "category": "开源工具与 Agent",
-      "published_at": "2026-12-29T09:14:26Z",
-      "also_reported": [],
-      "published_estimated": true
-    },
-    {
-      "id": "20261229-014",
-      "title_zh": "lusor-ai/lusor: 把 Agent 带到移动端，在云端大规模部署真实 iPhone 与 Android 设备",
-      "title_original": "lusor-ai/lusor: Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-      "url": "https://github.com/lusor-ai/lusor",
-      "source": "GitHub Trending",
-      "source_group": "开源与论文",
-      "category": "开源工具与 Agent",
-      "published_at": "2026-12-29T09:14:26Z",
-      "also_reported": [],
-      "published_estimated": true
-    },
-    {
-      "id": "20261229-015",
-      "title_zh": "yushui2022/Moltskin-Browser: 基于打补丁的 Chromium 的开源反检测指纹浏览器，为 AI Agent 提供隔离配置、代理与本地运行时",
-      "title_original": "yushui2022/Moltskin-Browser: Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "source": "GitHub Trending",
-      "source_group": "开源与论文",
-      "category": "开源工具与 Agent",
-      "published_at": "2026-12-29T09:14:26Z",
-      "also_reported": [],
-      "published_estimated": true
-    },
-    {
-      "id": "20261229-016",
-      "title_zh": "Panniantong/Agent-Reach: 给 AI Agent 看遍全网的眼睛，一个 CLI 读取并搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书，零 API 费用",
-      "title_original": "Panniantong/Agent-Reach: Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "source": "GitHub Trending",
-      "source_group": "开源与论文",
-      "category": "开源工具与 Agent",
-      "published_at": "2026-12-29T09:14:26Z",
+      "published_at": "2026-12-29T09:23:17Z",
       "also_reported": [],
       "published_estimated": true
     },
     {
       "id": "20261229-017",
-      "title_zh": "opendatalab/MinerU: 将 PDF、Office 等复杂文档转为 LLM 可直接使用的 Markdown/JSON，服务 Agent 工作流",
-      "title_original": "opendatalab/MinerU: Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "url": "https://github.com/opendatalab/MinerU",
+      "title_zh": "Thysrael/Horizon: 📡 你的个人AI新闻雷达，少噪音多信号，用AI构建专属新闻雷达",
+      "title_original": "Thysrael/Horizon: 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "url": "https://github.com/Thysrael/Horizon",
       "source": "GitHub Trending",
       "source_group": "开源与论文",
       "category": "开源工具与 Agent",
-      "published_at": "2026-12-29T09:14:26Z",
+      "published_at": "2026-12-29T09:23:17Z",
       "also_reported": [],
       "published_estimated": true
     },
     {
       "id": "20261229-018",
-      "title_zh": "sergebulaev/linkedin-skills: LinkedIn 的 Claude 技能，12 个 Claude Code 与 Codex 技能可在终端写 LinkedIn 帖子、写评论、分析信息流并建立发布节奏",
-      "title_original": "sergebulaev/linkedin-skills: Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "title_zh": "thisnick/agent-wechat: 开源微信客户端，支持桌面、CLI、API与AI Agent（OpenClaw）",
+      "title_original": "thisnick/agent-wechat: Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "url": "https://github.com/thisnick/agent-wechat",
       "source": "GitHub Trending",
       "source_group": "开源与论文",
       "category": "开源工具与 Agent",
-      "published_at": "2026-12-29T09:14:26Z",
+      "published_at": "2026-12-29T09:23:17Z",
       "also_reported": [],
       "published_estimated": true
     },
     {
       "id": "20261229-019",
+      "title_zh": "BitterSecurity/Decepticon: 面向红队的自主黑客Agent",
+      "title_original": "BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "source": "GitHub Trending",
+      "source_group": "开源与论文",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-29T09:23:17Z",
+      "also_reported": [],
+      "published_estimated": true
+    },
+    {
+      "id": "20261229-020",
+      "title_zh": "NVIDIA/warp: 用于GPU加速仿真、机器人与机器学习的Python框架",
+      "title_original": "NVIDIA/warp: A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "url": "https://github.com/NVIDIA/warp",
+      "source": "GitHub Trending",
+      "source_group": "开源与论文",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-29T09:23:17Z",
+      "also_reported": [],
+      "published_estimated": true
+    },
+    {
+      "id": "20261229-021",
+      "title_zh": "lusor-ai/lusor: 把Agent带到移动端，云端大规模部署真实iPhone与Android设备",
+      "title_original": "lusor-ai/lusor: Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "url": "https://github.com/lusor-ai/lusor",
+      "source": "GitHub Trending",
+      "source_group": "开源与论文",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-29T09:23:17Z",
+      "also_reported": [],
+      "published_estimated": true
+    },
+    {
+      "id": "20261229-022",
+      "title_zh": "yushui2022/Moltskin-Browser: 基于修补版Chromium的开源防检测指纹浏览器——隔离配置、代理及面向AI Agent（Claude、GPT/Codex、Antigravity、MCP）的本地运行时",
+      "title_original": "yushui2022/Moltskin-Browser: Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "source": "GitHub Trending",
+      "source_group": "开源与论文",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-29T09:23:17Z",
+      "also_reported": [],
+      "published_estimated": true
+    },
+    {
+      "id": "20261229-023",
+      "title_zh": "Panniantong/Agent-Reach: 给AI Agent一双看遍互联网的眼睛，读取并搜索Twitter、Reddit、YouTube、GitHub、Bilibili、小红书——一个CLI，零API费用",
+      "title_original": "Panniantong/Agent-Reach: Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "source": "GitHub Trending",
+      "source_group": "开源与论文",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-29T09:23:17Z",
+      "also_reported": [],
+      "published_estimated": true
+    },
+    {
+      "id": "20261229-024",
+      "title_zh": "opendatalab/MinerU: 将PDF和Office等复杂文档转为LLM可用的Markdown/JSON，服务Agentic工作流",
+      "title_original": "opendatalab/MinerU: Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "url": "https://github.com/opendatalab/MinerU",
+      "source": "GitHub Trending",
+      "source_group": "开源与论文",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-29T09:23:17Z",
+      "also_reported": [],
+      "published_estimated": true
+    },
+    {
+      "id": "20261229-025",
+      "title_zh": "sergebulaev/linkedin-skills: 面向LinkedIn的12个Claude Code与Codex技能，可在终端写拟人帖子、吸睛评论、分析信息流并建立发布节奏",
+      "title_original": "sergebulaev/linkedin-skills: Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "source": "GitHub Trending",
+      "source_group": "开源与论文",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-29T09:23:17Z",
+      "also_reported": [],
+      "published_estimated": true
+    },
+    {
+      "id": "20261229-026",
       "title_zh": "成果｜清华大学团队在《自然·通讯》发表文章，揭示大模型 “共谋协助”风险",
       "title_original": "成果｜清华大学团队在《自然·通讯》发表文章，揭示大模型 “共谋协助”风险",
       "url": "https://aiera.com.cn/2026/12/29/other/admin/130131/%e6%88%90%e6%9e%9c%ef%bd%9c%e6%b8%85%e5%8d%8e%e5%a4%a7%e5%ad%a6%e5%9b%a2%e9%98%9f%e5%9c%a8%e3%80%8a%e8%87%aa%e7%84%b6%c2%b7%e9%80%9a%e8%ae%af%e3%80%8b%e5%8f%91%e8%a1%a8%e6%96%87%e7%ab%a0%ef%bc%8c",
@@ -239,7 +318,7 @@
       "also_reported": []
     },
     {
-      "id": "20261229-020",
+      "id": "20261229-027",
       "title_zh": "黎曼猜想还能这么证？昔日学生和Claude这招，连菲奖得主都没想到！",
       "title_original": "黎曼猜想还能这么证？昔日学生和Claude这招，连菲奖得主都没想到！",
       "url": "https://aiera.com.cn/2026/12/29/other/admin/130097/%e9%bb%8e%e6%9b%bc%e7%8c%9c%e6%83%b3%e8%bf%98%e8%83%bd%e8%bf%99%e4%b9%88%e8%af%81%ef%bc%9f%e6%98%94%e6%97%a5%e5%ad%a6%e7%94%9f%e5%92%8cclaude%e8%bf%99%e6%8b%9b%ef%bc%8c%e8%bf%9e%e8%8f%b2%e5%a5%96",
@@ -250,7 +329,7 @@
       "also_reported": []
     },
     {
-      "id": "20261229-021",
+      "id": "20261229-028",
       "title_zh": "刚刚，OpenAI放出完整版BSD猜想证明！又一千禧年难题被破解？",
       "title_original": "刚刚，OpenAI放出完整版BSD猜想证明！又一千禧年难题被破解？",
       "url": "https://aiera.com.cn/2026/12/29/other/admin/130084/%e5%88%9a%e5%88%9a%ef%bc%8copenai%e6%94%be%e5%87%ba%e5%ae%8c%e6%95%b4%e7%89%88bsd%e7%8c%9c%e6%83%b3%e8%af%81%e6%98%8e%ef%bc%81%e5%8f%88%e4%b8%80%e5%8d%83%e7%a6%a7%e5%b9%b4%e9%9a%be%e9%a2%98%e8%a2%ab",
@@ -261,7 +340,7 @@
       "also_reported": []
     },
     {
-      "id": "20261229-022",
+      "id": "20261229-029",
       "title_zh": "VLA一直在绕弯路！具身学习新范式RoLT：标准VLM+极简设计就够了",
       "title_original": "VLA一直在绕弯路！具身学习新范式RoLT：标准VLM+极简设计就够了",
       "url": "https://aiera.com.cn/2026/12/29/other/admin/130043/vla%e4%b8%80%e7%9b%b4%e5%9c%a8%e7%bb%95%e5%bc%af%e8%b7%af%ef%bc%81%e5%85%b7%e8%ba%ab%e5%ad%a6%e4%b9%a0%e6%96%b0%e8%8c%83%e5%bc%8frolt%ef%bc%9a%e6%a0%87%e5%87%86vlm%e6%9e%81%e7%ae%80%e8%ae%be%e8%ae%a1",
@@ -272,7 +351,7 @@
       "also_reported": []
     },
     {
-      "id": "20261229-023",
+      "id": "20261229-030",
       "title_zh": "中国AI被美国榜坑惨！换张中国考卷，14万帧级铁证让它现原形",
       "title_original": "中国AI被美国榜坑惨！换张中国考卷，14万帧级铁证让它现原形",
       "url": "https://aiera.com.cn/2026/12/29/other/admin/129996/%e4%b8%ad%e5%9b%bdai%e8%a2%ab%e7%be%8e%e5%9b%bd%e6%a6%9c%e5%9d%91%e6%83%a8%ef%bc%81%e6%8d%a2%e5%bc%a0%e4%b8%ad%e5%9b%bd%e8%80%83%e5%8d%b7%ef%bc%8c14%e4%b8%87%e5%b8%a7%e7%ba%a7%e9%93%81%e8%af%81",
@@ -283,7 +362,7 @@
       "also_reported": []
     },
     {
-      "id": "20261229-024",
+      "id": "20261229-031",
       "title_zh": "刚刚，全球首个仿生Agent空降新智元！整个编辑部已沦陷：「活人」来了",
       "title_original": "刚刚，全球首个仿生Agent空降新智元！整个编辑部已沦陷：「活人」来了",
       "url": "https://aiera.com.cn/2026/12/29/other/admin/129971/%e5%88%9a%e5%88%9a%ef%bc%8c%e5%85%a8%e7%90%83%e9%a6%96%e4%b8%aa%e4%bb%bf%e7%94%9fagent%e7%a9%ba%e9%99%8d%e6%96%b0%e6%99%ba%e5%85%83%ef%bc%81%e6%95%b4%e4%b8%aa%e7%bc%96%e8%be%91%e9%83%a8%e5%b7%b2",
@@ -294,7 +373,31 @@
       "also_reported": []
     },
     {
-      "id": "20261229-025",
+      "id": "20261229-032",
+      "title_zh": "不写代码怎么做网站？三个 AI 生成示例的描述、用时与效果",
+      "title_original": "不写代码怎么做网站？三个 AI 生成示例的描述、用时与效果",
+      "url": "https://developer.aliyun.com/article/1808327",
+      "source": "阿里云开发者社区（AI）",
+      "source_group": "国内云厂商",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-28T16:00:00Z",
+      "also_reported": [],
+      "date_only": true
+    },
+    {
+      "id": "20261229-033",
+      "title_zh": "JVS Claw升级QoderWake：把更多日常事务交给你的 AI 数字员工",
+      "title_original": "JVS Claw升级QoderWake：把更多日常事务交给你的 AI 数字员工",
+      "url": "https://developer.aliyun.com/article/1808312",
+      "source": "阿里云开发者社区（AI）",
+      "source_group": "国内云厂商",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-28T16:00:00Z",
+      "also_reported": [],
+      "date_only": true
+    },
+    {
+      "id": "20261229-034",
       "title_zh": "Python 工程实践：AI 编程助手双窗配额监控与 15GB 云端备份校验门控",
       "title_original": "Python 工程实践：AI 编程助手双窗配额监控与 15GB 云端备份校验门控",
       "url": "https://developer.aliyun.com/article/1808257",
@@ -306,7 +409,7 @@
       "date_only": true
     },
     {
-      "id": "20261229-026",
+      "id": "20261229-035",
       "title_zh": "AI实践全流程：基于多IDE平台在EdgeOne Makers部署推箱子经典网页小游戏",
       "title_original": "AI实践全流程：基于多IDE平台在EdgeOne Makers部署推箱子经典网页小游戏",
       "url": "https://cloud.tencent.com/developer/article/2822842",
@@ -318,7 +421,7 @@
       "date_only": true
     },
     {
-      "id": "20261229-027",
+      "id": "20261229-036",
       "title_zh": "ShiftMind：用于NMR结构解析的双系统强化学习",
       "title_original": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
       "url": "https://arxiv.org/abs/2612.44685v1",
@@ -329,8 +432,8 @@
       "also_reported": []
     },
     {
-      "id": "20261229-028",
-      "title_zh": "Internet of Artifacts：面向联网自主AI系统的产物中心范式",
+      "id": "20261229-037",
+      "title_zh": "制品互联网：面向联网自主AI系统的制品中心范式",
       "title_original": "Internet of Artifacts: An Artifact-Centric Paradigm for Networked Autonomous AI Systems",
       "url": "https://arxiv.org/abs/2612.44684v1",
       "source": "arXiv（cs.AI / cs.CL / cs.LG）",
@@ -340,8 +443,8 @@
       "also_reported": []
     },
     {
-      "id": "20261229-029",
-      "title_zh": "利用EP2D信道预测降低6G NTN的DM-RS开销",
+      "id": "20261229-038",
+      "title_zh": "基于EP2D信道预测降低6G非地面网络DM-RS开销",
       "title_original": "Reduced DM-RS Overhead in 6G NTNs with EP2D Channel Prediction",
       "url": "https://arxiv.org/abs/2612.44678v1",
       "source": "arXiv（cs.AI / cs.CL / cs.LG）",
@@ -351,8 +454,8 @@
       "also_reported": []
     },
     {
-      "id": "20261229-030",
-      "title_zh": "AthenaTTS-Bench：现代希腊语复杂语言挑战的评估框架",
+      "id": "20261229-039",
+      "title_zh": "AthenaTTS-Bench：现代希腊语复杂语言挑战评估框架",
       "title_original": "AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek",
       "url": "https://arxiv.org/abs/2612.44674v1",
       "source": "arXiv（cs.AI / cs.CL / cs.LG）",
@@ -362,8 +465,8 @@
       "also_reported": []
     },
     {
-      "id": "20261229-031",
-      "title_zh": "ModuleFit：在模型合并中保留模块组成",
+      "id": "20261229-040",
+      "title_zh": "ModuleFit：在模型合并中保留模块组合",
       "title_original": "ModuleFit: Preserving Module Composition in Model Merge",
       "url": "https://arxiv.org/abs/2612.44671v1",
       "source": "arXiv（cs.AI / cs.CL / cs.LG）",
@@ -373,8 +476,8 @@
       "also_reported": []
     },
     {
-      "id": "20261229-032",
-      "title_zh": "校准不确定性发现超离子固态电解质：多模态预训练模型上的机制路由级联",
+      "id": "20261229-041",
+      "title_zh": "发现超离子固态电解质的校准不确定性：多模态预训练模型的状态路由级联",
       "title_original": "Calibrated uncertainty for the discovery of superionic solid electrolytes: a regime-routed cascade on a multimodal pretrained model",
       "url": "https://arxiv.org/abs/2612.44665v1",
       "source": "arXiv（cs.AI / cs.CL / cs.LG）",
@@ -384,18 +487,7 @@
       "also_reported": []
     },
     {
-      "id": "20261229-033",
-      "title_zh": "网易LobsterAI报告：四季度算力消耗达一季度的397.1倍",
-      "title_original": "网易LobsterAI报告：四季度算力消耗达一季度的397.1倍",
-      "url": "https://36kr.com/newsflashes/4133013596268041",
-      "source": "36氪",
-      "source_group": "中文科技媒体",
-      "category": "AI+云计算/企业落地",
-      "published_at": "2026-12-29T08:17:13Z",
-      "also_reported": []
-    },
-    {
-      "id": "20261229-034",
+      "id": "20261229-042",
       "title_zh": "告别传统模式：生成式 AI 如何重构直播新生态？",
       "title_original": "告别传统模式：生成式 AI 如何重构直播新生态？",
       "url": "https://www.infoq.cn/article/c8Fiq0xJpmtZWs2UCkb1",
@@ -406,7 +498,7 @@
       "also_reported": []
     },
     {
-      "id": "20261229-035",
+      "id": "20261229-043",
       "title_zh": "2026企业级Agent实战案例精选",
       "title_original": "2026企业级Agent实战案例精选",
       "url": "https://www.infoq.cn/minibook/QgKJ4BSEBdAldeNJlXoP",
@@ -417,7 +509,7 @@
       "also_reported": []
     },
     {
-      "id": "20261229-036",
+      "id": "20261229-044",
       "title_zh": "亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据",
       "title_original": "亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据",
       "url": "https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p",
@@ -428,7 +520,7 @@
       "also_reported": []
     },
     {
-      "id": "20261229-037",
+      "id": "20261229-045",
       "title_zh": "为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
       "title_original": "为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
       "url": "https://www.infoq.cn/article/0Kmu6KXktcZZIVoP1p9E",
@@ -439,7 +531,85 @@
       "also_reported": []
     },
     {
-      "id": "20261229-038",
+      "id": "20261229-046",
+      "title_zh": "用企业微信二次开发 API 搭建 AI 数字员工：文本、语音与人工接管",
+      "title_original": "用企业微信二次开发 API 搭建 AI 数字员工：文本、语音与人工接管",
+      "url": "https://developer.aliyun.com/article/1808322",
+      "source": "阿里云开发者社区（AI）",
+      "source_group": "国内云厂商",
+      "category": "AI+云计算/企业落地",
+      "published_at": "2026-12-28T16:00:00Z",
+      "also_reported": [],
+      "date_only": true
+    },
+    {
+      "id": "20261229-047",
+      "title_zh": "阿里云万小智AI建站全流程解析：对话式生成、版本定价与选型建议",
+      "title_original": "阿里云万小智AI建站全流程解析：对话式生成、版本定价与选型建议",
+      "url": "https://developer.aliyun.com/article/1808301",
+      "source": "阿里云开发者社区（AI）",
+      "source_group": "国内云厂商",
+      "category": "AI+云计算/企业落地",
+      "published_at": "2026-12-28T16:00:00Z",
+      "also_reported": [],
+      "date_only": true
+    },
+    {
+      "id": "20261229-048",
+      "title_zh": "阿里云万小智AI建站发布上线全流程指南：版本选择、节点合规与域名绑定实务",
+      "title_original": "阿里云万小智AI建站发布上线全流程指南：版本选择、节点合规与域名绑定实务",
+      "url": "https://developer.aliyun.com/article/1808297",
+      "source": "阿里云开发者社区（AI）",
+      "source_group": "国内云厂商",
+      "category": "AI+云计算/企业落地",
+      "published_at": "2026-12-28T16:00:00Z",
+      "also_reported": [],
+      "date_only": true
+    },
+    {
+      "id": "20261229-049",
+      "title_zh": "阿里云万小智AI建站标准版与高级版采购对比：七项配置差异与场景化选型建议",
+      "title_original": "阿里云万小智AI建站标准版与高级版采购对比：七项配置差异与场景化选型建议",
+      "url": "https://developer.aliyun.com/article/1808296",
+      "source": "阿里云开发者社区（AI）",
+      "source_group": "国内云厂商",
+      "category": "AI+云计算/企业落地",
+      "published_at": "2026-12-28T16:00:00Z",
+      "also_reported": [],
+      "date_only": true
+    },
+    {
+      "id": "20261229-050",
+      "title_zh": "阿里云万小智AI建站3.0深度评估：对话式全栈交付、GEO+SEO获客能力与最新资费盘点",
+      "title_original": "阿里云万小智AI建站3.0深度评估：对话式全栈交付、GEO+SEO获客能力与最新资费盘点",
+      "url": "https://developer.aliyun.com/article/1808295",
+      "source": "阿里云开发者社区（AI）",
+      "source_group": "国内云厂商",
+      "category": "AI+云计算/企业落地",
+      "published_at": "2026-12-28T16:00:00Z",
+      "also_reported": [],
+      "date_only": true
+    },
+    {
+      "id": "20261229-051",
+      "title_zh": "阿里云千问办公QwenWork收费体系详解：免费积分权益与个人企业版本选型指南",
+      "title_original": "阿里云千问办公QwenWork收费体系详解：免费积分权益与个人企业版本选型指南",
+      "url": "https://developer.aliyun.com/article/1808286",
+      "source": "阿里云开发者社区（AI）",
+      "source_group": "国内云厂商",
+      "category": "AI+云计算/企业落地",
+      "published_at": "2026-12-28T16:00:00Z",
+      "also_reported": [
+        {
+          "source": "阿里云开发者社区（AI）",
+          "title_zh": "阿里云千问办公QwenWork版本选型指南：个人订阅与企业席位的计费、积分及安全差异",
+          "url": "https://developer.aliyun.com/article/1808281"
+        }
+      ],
+      "date_only": true
+    },
+    {
+      "id": "20261229-052",
       "title_zh": "构建招采及标书智能体：自动化解析、合规审查与生成实践",
       "title_original": "构建招采及标书智能体：自动化解析、合规审查与生成实践",
       "url": "https://developer.aliyun.com/article/1808285",
@@ -451,7 +621,7 @@
       "date_only": true
     },
     {
-      "id": "20261229-039",
+      "id": "20261229-053",
       "title_zh": "控制台问答一套、自然语言取数一套，阿里云 RDS 的两个 AI 入口怎么分工",
       "title_original": "控制台问答一套、自然语言取数一套，阿里云 RDS 的两个 AI 入口怎么分工",
       "url": "https://developer.aliyun.com/article/1808283",
@@ -463,79 +633,7 @@
       "date_only": true
     },
     {
-      "id": "20261229-040",
-      "title_zh": "阿里云百炼Token Plan第三方工具兼容详解：Cursor、Claude Code与Cline接入能力及使用边界",
-      "title_original": "阿里云百炼Token Plan第三方工具兼容详解：Cursor、Claude Code与Cline接入能力及使用边界",
-      "url": "https://developer.aliyun.com/article/1808270",
-      "source": "阿里云开发者社区（AI）",
-      "source_group": "国内云厂商",
-      "category": "AI+云计算/企业落地",
-      "published_at": "2026-12-28T16:00:00Z",
-      "also_reported": [],
-      "date_only": true
-    },
-    {
-      "id": "20261229-041",
-      "title_zh": "阿里云自研大模型选型全景：文本、多模态、图像视频、语音与向量模型指南",
-      "title_original": "阿里云自研大模型选型全景：文本、多模态、图像视频、语音与向量模型指南",
-      "url": "https://developer.aliyun.com/article/1808266",
-      "source": "阿里云开发者社区（AI）",
-      "source_group": "国内云厂商",
-      "category": "AI+云计算/企业落地",
-      "published_at": "2026-12-28T16:00:00Z",
-      "also_reported": [],
-      "date_only": true
-    },
-    {
-      "id": "20261229-042",
-      "title_zh": "阿里云万小智AI建站轻量版与标准版选型对比：功能差异、资源配额与价格解析",
-      "title_original": "阿里云万小智AI建站轻量版与标准版选型对比：功能差异、资源配额与价格解析",
-      "url": "https://developer.aliyun.com/article/1808256",
-      "source": "阿里云开发者社区（AI）",
-      "source_group": "国内云厂商",
-      "category": "AI+云计算/企业落地",
-      "published_at": "2026-12-28T16:00:00Z",
-      "also_reported": [],
-      "date_only": true
-    },
-    {
-      "id": "20261229-043",
-      "title_zh": "2027年阿里云万小智 AI 建站系统介绍及测评",
-      "title_original": "2027年阿里云万小智 AI 建站系统介绍及测评",
-      "url": "https://developer.aliyun.com/article/1808255",
-      "source": "阿里云开发者社区（AI）",
-      "source_group": "国内云厂商",
-      "category": "AI+云计算/企业落地",
-      "published_at": "2026-12-28T16:00:00Z",
-      "also_reported": [],
-      "date_only": true
-    },
-    {
-      "id": "20261229-044",
-      "title_zh": "AI 把一个问题拆成五个子问题：一篇内容如何覆盖整组问法",
-      "title_original": "AI 把一个问题拆成五个子问题：一篇内容如何覆盖整组问法",
-      "url": "https://developer.aliyun.com/article/1808254",
-      "source": "阿里云开发者社区（AI）",
-      "source_group": "国内云厂商",
-      "category": "AI+云计算/企业落地",
-      "published_at": "2026-12-28T16:00:00Z",
-      "also_reported": [],
-      "date_only": true
-    },
-    {
-      "id": "20261229-045",
-      "title_zh": "阿里云轻量应用服务器智能体专用型商务解析：Agent原生实例规格、Credits额度与使用限制",
-      "title_original": "阿里云轻量应用服务器智能体专用型商务解析：Agent原生实例规格、Credits额度与使用限制",
-      "url": "https://developer.aliyun.com/article/1808246",
-      "source": "阿里云开发者社区（AI）",
-      "source_group": "国内云厂商",
-      "category": "AI+云计算/企业落地",
-      "published_at": "2026-12-28T16:00:00Z",
-      "also_reported": [],
-      "date_only": true
-    },
-    {
-      "id": "20261229-046",
+      "id": "20261229-054",
       "title_zh": "9 个接口喂进大模型，它把 20 条样本当成了全量：一次大模型输入裁剪与口径治理复盘",
       "title_original": "9 个接口喂进大模型，它把 20 条样本当成了全量：一次大模型输入裁剪与口径治理复盘",
       "url": "https://cloud.tencent.com/developer/article/2823077",
