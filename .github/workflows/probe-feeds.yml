@@ -1,0 +1,44 @@
+name: 临时探针（跑完即删）
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: 测试候选中文源在当前 runner 的可达性
+        run: |
+          python - <<'PY'
+          import requests
+          UA_CHROME = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          UA_FEED = "feedparser/6.0.14 +https://github.com/kurtmckee/feedparser/"
+          targets = [
+              ("leiphone-feed", "https://www.leiphone.com/feed"),
+              ("leiphone-feed-slash", "https://www.leiphone.com/feed/"),
+              ("leiphone-rss", "https://www.leiphone.com/rss"),
+              ("leiphone-home", "https://www.leiphone.com/"),
+              ("ifanr", "https://www.ifanr.com/feed"),
+              ("tmtpost", "https://www.tmtpost.com/feed"),
+              ("huxiu", "https://www.huxiu.com/rss/0.xml"),
+              ("zhidx", "https://zhidx.com/feed"),
+              ("pingwest", "https://www.pingwest.com/feed"),
+              ("jiqizhixin", "https://www.jiqizhixin.com/rss"),
+              ("sina-tech", "https://rss.sina.com.cn/tech/rollnews.xml"),
+              ("leiphone-api", "https://www.leiphone.com/api/page/list?page=1"),
+          ]
+          for name, url in targets:
+              for tag, ua in (("chrome", UA_CHROME), ("feed", UA_FEED)):
+                  try:
+                      r = requests.get(url, headers={"User-Agent": ua, "Accept": "*/*"}, timeout=20)
+                      body = r.text or ""
+                      head = body[:60].replace("\n", " ").replace("\r", " ")
+                      items = body.count("<item") + body.count("<entry")
+                      print(f"{name:22s} {tag:6s} -> {r.status_code} {r.headers.get('content-type','')[:30]:30s} len={len(body):7d} items={items:3d} first={head!r}", flush=True)
+                  except Exception as e:
+                      print(f"{name:22s} {tag:6s} -> ERR {str(e)[:90]}", flush=True)
+          PY
