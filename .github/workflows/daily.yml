@@ -2,12 +2,15 @@ name: 每日抓取并发布看板
 
 on:
   schedule:
-    # 每天北京时间 07:30（UTC 前一天 23:30）自动运行
-    - cron: "30 23 * * *"
+    # 每天北京时间 08:13 主跑（UTC 00:13），08:43（UTC 00:43）、09:13（UTC 01:13）为兜底槽位
+    # 避开整点/半点调度高峰；定时槽位发现当天 data/<date>.json 已存在会自动跳过（幂等）
+    - cron: "13 0 * * *"
+    - cron: "43 0 * * *"
+    - cron: "13 1 * * *"
   workflow_dispatch:
     inputs:
       date:
-        description: "归档日期 YYYY-MM-DD（留空 = 北京时间今天；仅补抓当日 24h 窗口）"
+        description: "归档日期 YYYY-MM-DD（留空 = 北京时间今天；手动触发总是强制执行，不跳过）"
         required: false
         default: ""
 
@@ -33,40 +36,54 @@ jobs:
       - name: 检出仓库
         uses: actions/checkout@v4
 
+      - name: 判断当天数据是否已生成（仅定时槽位幂等跳过）
+        id: guard
+        env:
+          TARGET_DATE: ${{ github.event.inputs.date }}
+        run: |
+          DATE="${TARGET_DATE:-$(TZ=Asia/Shanghai date +%F)}"
+          echo "date=$DATE" >> "$GITHUB_OUTPUT"
+          SKIP=false
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            if python3 -c "import json,sys; from pathlib import Path; p=Path('data')/f'{sys.argv[1]}.json'; d=json.loads(p.read_text(encoding='utf-8')) if p.exists() else {}; sys.exit(0 if d.get('items') and d.get('date')==sys.argv[1] else 1)" "$DATE"; then
+              SKIP=true
+            fi
+          fi
+          echo "skip=$SKIP" >> "$GITHUB_OUTPUT"
+          if [ "$SKIP" = "true" ]; then
+            echo "定时槽位：$DATE 的数据已存在，跳过抓取/豆包/提交/部署"
+          else
+            echo "开始处理日期：$DATE（event=${{ github.event_name }}）"
+          fi
+
       - name: 安装 Python 3.12
+        if: steps.guard.outputs.skip != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
 
       - name: 安装依赖
+        if: steps.guard.outputs.skip != 'true'
         run: pip install -r requirements.txt
 
       - name: 抓取最近 24 小时资讯
+        if: steps.guard.outputs.skip != 'true'
         env:
-          TARGET_DATE: ${{ github.event.inputs.date }}
-        run: |
-          if [ -n "$TARGET_DATE" ]; then
-            python scripts/fetch_news.py --date "$TARGET_DATE"
-          else
-            python scripts/fetch_news.py
-          fi
+          TARGET_DATE: ${{ steps.guard.outputs.date }}
+        run: python scripts/fetch_news.py --date "$TARGET_DATE"
 
       - name: 翻译、分类、同事件合并、每日总结（豆包）
+        if: steps.guard.outputs.skip != 'true'
         env:
           ARK_API_KEY: ${{ secrets.ARK_API_KEY }}
           ARK_MODEL: ${{ vars.ARK_MODEL }}
           ARK_BASE_URL: ${{ vars.ARK_BASE_URL }}
-          TARGET_DATE: ${{ github.event.inputs.date }}
-        run: |
-          if [ -n "$TARGET_DATE" ]; then
-            python scripts/build_data.py --date "$TARGET_DATE"
-          else
-            python scripts/build_data.py
-          fi
+          TARGET_DATE: ${{ steps.guard.outputs.date }}
+        run: python scripts/build_data.py --date "$TARGET_DATE"
 
       - name: 保存抓取原始数据（排障用，7 天）
-        if: always()
+        if: always() && steps.guard.outputs.skip != 'true'
         uses: actions/upload-artifact@v4
         with:
           name: raw-items
@@ -75,6 +92,9 @@ jobs:
           retention-days: 7
 
       - name: 提交当日数据到仓库
+        if: steps.guard.outputs.skip != 'true'
+        env:
+          TARGET_DATE: ${{ steps.guard.outputs.date }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -82,11 +102,12 @@ jobs:
           if git diff --cached --quiet; then
             echo "data/ 无变化，跳过提交"
           else
-            git commit -m "chore(data): 更新 $(TZ=Asia/Shanghai date +%F) 日报"
+            git commit -m "chore(data): 更新 ${TARGET_DATE} 日报"
             git push
           fi
 
       - name: 组装静态站点（web/ + data/）
+        if: steps.guard.outputs.skip != 'true'
         run: |
           rm -rf site
           mkdir -p site/data
@@ -94,15 +115,18 @@ jobs:
           cp data/*.json site/data/
 
       - name: 配置 GitHub Pages
+        if: steps.guard.outputs.skip != 'true'
         uses: actions/configure-pages@v5
         with:
           enablement: true
 
       - name: 上传站点文件
+        if: steps.guard.outputs.skip != 'true'
         uses: actions/upload-pages-artifact@v3
         with:
           path: site
 
       - name: 发布到 GitHub Pages
+        if: steps.guard.outputs.skip != 'true'
         id: deployment
         uses: actions/deploy-pages@v4

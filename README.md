@@ -1,6 +1,6 @@
 # AI 资讯每日看板
 
-每天北京时间 **07:30** 自动聚合国内外可信 AI 信息源，用豆包（火山方舟）做标题中译、主题分类、同事件合并与每日速览，生成一份纯静态的「AI 资讯每日看板」，通过 GitHub Pages 免费托管。
+每天北京时间 **08:13** 自动聚合国内外可信 AI 信息源（08:43、09:13 为兜底槽位），用豆包（火山方舟）做标题中译、主题分类、同事件合并与每日速览，生成一份纯静态的「AI 资讯每日看板」，通过 GitHub Pages 免费托管。
 
 - 在线看板：<https://cy-wq-cpu.github.io/ai-daily-dashboard/>
 - 技术栈：Python 3.12（requests + feedparser + beautifulsoup4 + PyYAML）+ 原生 HTML/CSS/JS 单页（无框架、无构建）+ GitHub Actions + GitHub Pages
@@ -37,7 +37,7 @@ ai-daily-dashboard/
 ## 工作流程
 
 ```
-定时 07:30（UTC 23:30）
+定时 08:13 主跑（UTC 00:13；08:43 / 09:13 兜底槽位，当天 data/<date>.json 已存在则幂等跳过）
   └─ fetch_news.py    抓取各源最近 24h 条目 → 清洗（去广告/招聘/活动、去追踪参数、URL 去重）
        └─ build_data.py  ① 英文标题交豆包翻译
                          ② 豆包分入三大主题，0 = 不属于则不展示（仅按标题判断）
@@ -90,8 +90,10 @@ python -m http.server 8765 --directory .
    - `ARK_MODEL`：模型名或推理接入点 ID（必填，否则脚本按未配置 Key 降级运行）
    - `ARK_BASE_URL`：可选，默认 `https://ark.cn-beijing.volces.com/api/v3`。**如果 Key 是火山方舟 Coding / Agent Plan 的专属 API Key（`ark-` 开头）且模型是 `deepseek-v4.1-flash-economy` 这类套餐模型，普通 `/api/v3` 会返回 401，必须填 `https://ark.cn-beijing.volces.com/api/plan/v3`**
 3. **Pages → Build and deployment → Source**：选 `GitHub Actions`（工作流里的 `configure-pages` 也会尝试自动开启）
-4. **Actions** 页手动点一次 `Run workflow`（`workflow_dispatch`）验证；之后每天 07:30 自动运行
+4. **Actions** 页手动点一次 `Run workflow`（`workflow_dispatch`）验证；之后每天北京时间 08:13 自动运行（08:43 / 09:13 兜底槽位）
 5. 首次运行成功后访问 `https://<用户名>.github.io/ai-daily-dashboard/`
+
+> 定时可靠性：GitHub Actions 的 `schedule` 是"尽力而为"的调度（高负载时会延迟甚至漏跑），所以配置了 3 个错峰槽位（北京 08:13 / 08:43 / 09:13）。定时触发时，工作流开头会检查 `data/<北京今天>.json` 是否已有有效条目，已有则直接跳过抓取、豆包调用、提交与部署；若三个槽位都漏跑，到 Actions 手动 `Run workflow` 即可补跑（手动触发总是强制执行，不跳过）。
 
 工作流 `daily.yml` 的权限：`contents: write`（提交 `data/`）、`pages: write`、`id-token: write`（发布 Pages）。若仓库启用了分支保护导致 bot 无法 push，需要允许 GitHub Actions 推送或关闭保护。
 
