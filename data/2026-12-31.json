@@ -1,0 +1,552 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T09:01:56+08:00",
+  "summary": {
+    "points": [
+      "阿里发布新一代语音模型Qwen-Audio-4，称语音合成登顶全球第一；小米发布走向真实世界的通用机器人基座模型Xiaomi-Robotics-2。",
+      "元点机器人达成全球首个5000台消费级人形机器人量产交付，并全球首度开放量产工厂；高德发布具身仿真平台ABot-Sim 0，真机补拣货成功率超90%。",
+      "摩尔线程发布旗舰GPU S6000，DeepSeek跑出480 Token/s，万亿科学模型已开训。",
+      "谷歌发布正式报告称Gemini遭黑客入侵事件具有重大性；北大数学教授宣称攻克数学大一统，匿名者在GitHub放出1816万行代码。",
+      "前美团高管创业的机器人原生平台获千方、鼎晖、九合等超亿元融资；按摩理疗机器人公司完成近亿元融资，已累计部署数百台。"
+    ]
+  },
+  "stats": {
+    "total": 46,
+    "by_category": {
+      "大模型与产品发布": 15,
+      "开源工具与 Agent": 20,
+      "AI+云计算/企业落地": 11
+    }
+  },
+  "items": [
+    {
+      "id": "20261231-001",
+      "title_zh": "如何关闭 Google Docs 里的 AI 弹窗",
+      "title_original": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
+      "source": "TechCrunch AI",
+      "source_group": "海外科技媒体",
+      "category": "大模型与产品发布",
+      "published_at": "2026-12-30T15:27:00Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-002",
+      "title_zh": "Google 又砍掉一项发布时大力宣传的 Pixel AI 功能",
+      "title_original": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge AI",
+      "source_group": "海外科技媒体",
+      "category": "大模型与产品发布",
+      "published_at": "2026-12-30T11:00:48Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-003",
+      "title_zh": "中信证券：建议关注AI硬件创新带动的端侧芯片需求增长",
+      "title_original": "中信证券：建议关注AI硬件创新带动的端侧芯片需求增长",
+      "url": "https://36kr.com/newsflashes/4135413291165193",
+      "source": "36氪",
+      "source_group": "中文科技媒体",
+      "category": "大模型与产品发布",
+      "published_at": "2026-12-31T00:55:51Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-004",
+      "title_zh": "谷歌发布正式报告：Gemini遭黑客入侵事件具有重大性",
+      "title_original": "谷歌发布正式报告：Gemini遭黑客入侵事件具有重大性",
+      "url": "https://36kr.com/newsflashes/4135394625660424",
+      "source": "36氪",
+      "source_group": "中文科技媒体",
+      "category": "大模型与产品发布",
+      "published_at": "2026-12-31T00:35:52Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-005",
+      "title_zh": "英国被敦促放宽财政规则，以150亿英镑投资支持人工智能",
+      "title_original": "英国被敦促放宽财政规则，以150亿英镑投资支持人工智能",
+      "url": "https://36kr.com/newsflashes/4135385580889859",
+      "source": "36氪",
+      "source_group": "中文科技媒体",
+      "category": "大模型与产品发布",
+      "published_at": "2026-12-31T00:28:35Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-006",
+      "title_zh": "Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失",
+      "title_original": "Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失",
+      "url": "https://www.infoq.cn/article/NuCCUO7UDhaJf3vQlovS",
+      "source": "InfoQ 中文",
+      "source_group": "中文科技媒体",
+      "category": "大模型与产品发布",
+      "published_at": "2026-12-30T18:07:40Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-007",
+      "title_zh": "AI 时代，我们该如何守住人类的主体性",
+      "title_original": "AI 时代，我们该如何守住人类的主体性",
+      "url": "https://www.infoq.cn/article/LJ8pa7o89F4YcSil6Yh8",
+      "source": "InfoQ 中文",
+      "source_group": "中文科技媒体",
+      "category": "大模型与产品发布",
+      "published_at": "2026-12-30T14:00:00Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-008",
+      "title_zh": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
+      "title_original": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
+      "url": "https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM",
+      "source": "InfoQ 中文",
+      "source_group": "中文科技媒体",
+      "category": "大模型与产品发布",
+      "published_at": "2026-12-30T11:04:22Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-009",
+      "title_zh": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+      "title_original": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+      "url": "https://www.qbitai.com/2026/12/520116.html",
+      "source": "量子位",
+      "source_group": "中文科技媒体",
+      "category": "大模型与产品发布",
+      "published_at": "2026-12-30T10:13:28Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-010",
+      "title_zh": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5",
+      "title_original": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5",
+      "url": "https://www.ifanr.com/1705424",
+      "source": "爱范儿",
+      "source_group": "中文科技媒体",
+      "category": "大模型与产品发布",
+      "published_at": "2026-12-30T09:41:53Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-011",
+      "title_zh": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+      "title_original": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+      "url": "https://www.qbitai.com/2026/12/520099.html",
+      "source": "量子位",
+      "source_group": "中文科技媒体",
+      "category": "大模型与产品发布",
+      "published_at": "2026-12-30T07:52:09Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-012",
+      "title_zh": "背后工作室获阅文集团投资，希望做出 AI 时代的《盛世天下》｜36氪融资首发",
+      "title_original": "背后工作室获阅文集团投资，希望做出 AI 时代的《盛世天下》｜36氪融资首发",
+      "url": "https://36kr.com/p/4127139571833353",
+      "source": "36氪",
+      "source_group": "中文科技媒体",
+      "category": "大模型与产品发布",
+      "published_at": "2026-12-30T06:50:50Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-013",
+      "title_zh": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+      "title_original": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+      "url": "https://www.qbitai.com/2026/12/520085.html",
+      "source": "量子位",
+      "source_group": "中文科技媒体",
+      "category": "大模型与产品发布",
+      "published_at": "2026-12-30T06:06:28Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-014",
+      "title_zh": "前美团高管创业做“机器人原生新一代平台”，拿下千方、鼎晖、九合等超亿元融资｜硬氪首发",
+      "title_original": "前美团高管创业做“机器人原生新一代平台”，拿下千方、鼎晖、九合等超亿元融资｜硬氪首发",
+      "url": "https://36kr.com/p/4124254097051912",
+      "source": "36氪",
+      "source_group": "中文科技媒体",
+      "category": "大模型与产品发布",
+      "published_at": "2026-12-30T01:55:22Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-015",
+      "title_zh": "阿里云千问AI最新活动解读：Qwen4-Max预览版首发与TokenPlan五折权益",
+      "title_original": "阿里云千问AI最新活动解读：Qwen4-Max预览版首发与TokenPlan五折权益",
+      "url": "https://developer.aliyun.com/article/1809284",
+      "source": "阿里云开发者社区（AI）",
+      "source_group": "国内云厂商",
+      "category": "大模型与产品发布",
+      "published_at": "2026-12-30T16:00:00Z",
+      "also_reported": [],
+      "date_only": true
+    },
+    {
+      "id": "20261231-016",
+      "title_zh": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+      "title_original": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+      "url": "https://www.qbitai.com/2026/12/520106.html",
+      "source": "量子位",
+      "source_group": "中文科技媒体",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-30T08:09:17Z",
+      "also_reported": [
+        {
+          "source": "新智元",
+          "title_zh": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+          "url": "https://aiera.com.cn/2026/12/30/other/admin/130356/%e9%ab%98%e5%be%b7%e5%8f%91%e5%b8%83%e5%85%b7%e8%ba%ab%e4%bb%bf%e7%9c%9f%e5%b9%b3%e5%8f%b0abot-sim-0%ef%bc%8c%e6%89%93%e9%80%9a%e5%85%b7%e8%ba%ab%e4%bb%bf%e7%9c%9f%e8%ae%ad%e7%bb%83%e5%85%a8%e9%93%be"
+        }
+      ]
+    },
+    {
+      "id": "20261231-017",
+      "title_zh": "cursor/plugins: Cursor 插件规范与官方插件",
+      "title_original": "cursor/plugins: Cursor plugin specification and official plugins",
+      "url": "https://github.com/cursor/plugins",
+      "source": "GitHub Trending",
+      "source_group": "开源与论文",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-31T00:57:25Z",
+      "also_reported": [],
+      "published_estimated": true
+    },
+    {
+      "id": "20261231-018",
+      "title_zh": "0x0funky/agent-sprite-forge: 把请求变成 2D 游戏美术的 Agent 技能：角色、动作、地图，如今还能生成浏览器可玩的完整游戏",
+      "title_original": "0x0funky/agent-sprite-forge: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source": "GitHub Trending",
+      "source_group": "开源与论文",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-31T00:57:25Z",
+      "also_reported": [],
+      "published_estimated": true
+    },
+    {
+      "id": "20261231-019",
+      "title_zh": "mattpocock/skills: 真正工程师的技能，直接来自我的 .agents 目录",
+      "title_original": "mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.",
+      "url": "https://github.com/mattpocock/skills",
+      "source": "GitHub Trending",
+      "source_group": "开源与论文",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-31T00:57:25Z",
+      "also_reported": [],
+      "published_estimated": true
+    },
+    {
+      "id": "20261231-020",
+      "title_zh": "pbakaus/impeccable: 编码 Agent 的设计词汇：用 polish、bolder 引导，用 critique、audit 审查，发布前拦截 AI 垃圾",
+      "title_original": "pbakaus/impeccable: The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "url": "https://github.com/pbakaus/impeccable",
+      "source": "GitHub Trending",
+      "source_group": "开源与论文",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-31T00:57:25Z",
+      "also_reported": [],
+      "published_estimated": true
+    },
+    {
+      "id": "20261231-021",
+      "title_zh": "BitterSecurity/Decepticon: 面向红队的自主黑客 Agent",
+      "title_original": "BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "source": "GitHub Trending",
+      "source_group": "开源与论文",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-31T00:57:25Z",
+      "also_reported": [],
+      "published_estimated": true
+    },
+    {
+      "id": "20261231-022",
+      "title_zh": "infiniflow/ragflow: RAGFlow 是 Agent 原生数据库，从检索增强生成引擎成长为上下文基础设施",
+      "title_original": "infiniflow/ragflow: RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "url": "https://github.com/infiniflow/ragflow",
+      "source": "GitHub Trending",
+      "source_group": "开源与论文",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-31T00:57:25Z",
+      "also_reported": [],
+      "published_estimated": true
+    },
+    {
+      "id": "20261231-023",
+      "title_zh": "thisnick/agent-wechat: 已暂停，更新见 thisnick.me/updates",
+      "title_original": "thisnick/agent-wechat: Paused. Updates: thisnick.me/updates",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "source": "GitHub Trending",
+      "source_group": "开源与论文",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-31T00:57:25Z",
+      "also_reported": [],
+      "published_estimated": true
+    },
+    {
+      "id": "20261231-024",
+      "title_zh": "coreyhaines31/marketingskills: 面向 Claude Code 和 AI Agent 的营销技能：CRO、文案、SEO、分析与增长工程",
+      "title_original": "coreyhaines31/marketingskills: Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "source": "GitHub Trending",
+      "source_group": "开源与论文",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-31T00:57:25Z",
+      "also_reported": [],
+      "published_estimated": true
+    },
+    {
+      "id": "20261231-025",
+      "title_zh": "opendatalab/MinerU: 将 PDF 和 Office 等复杂文档转为 LLM 可用的 Markdown/JSON，服务 Agent 工作流",
+      "title_original": "opendatalab/MinerU: Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "url": "https://github.com/opendatalab/MinerU",
+      "source": "GitHub Trending",
+      "source_group": "开源与论文",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-31T00:57:25Z",
+      "also_reported": [],
+      "published_estimated": true
+    },
+    {
+      "id": "20261231-026",
+      "title_zh": "firecrawl/firecrawl: Firecrawl 是让 Agent 更聪明的知识基础设施，连接 Agent 到网络以及收纳其他一切的 Alexandria 库",
+      "title_original": "firecrawl/firecrawl: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "GitHub Trending",
+      "source_group": "开源与论文",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-31T00:57:25Z",
+      "also_reported": [],
+      "published_estimated": true
+    },
+    {
+      "id": "20261231-027",
+      "title_zh": "刚刚，北大数学教授宣称攻克数学大一统！匿名者GitHub同时放出1816万行代码",
+      "title_original": "刚刚，北大数学教授宣称攻克数学大一统！匿名者GitHub同时放出1816万行代码",
+      "url": "https://aiera.com.cn/2026/12/31/other/admin/130522/%e5%88%9a%e5%88%9a%ef%bc%8c%e5%8c%97%e5%a4%a7%e6%95%b0%e5%ad%a6%e6%95%99%e6%8e%88%e5%ae%a3%e7%a7%b0%e6%94%bb%e5%85%8b%e6%95%b0%e5%ad%a6%e5%a4%a7%e4%b8%80%e7%bb%9f%ef%bc%81%e5%8c%bf%e5%90%8d%e8%80%85gi",
+      "source": "新智元",
+      "source_group": "中文科技媒体",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-31T00:04:57Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-028",
+      "title_zh": "英伟达给世界模型补物理课，16B在固体力学场景预测中追平64B！",
+      "title_original": "英伟达给世界模型补物理课，16B在固体力学场景预测中追平64B！",
+      "url": "https://aiera.com.cn/2026/12/31/other/admin/130488/%e8%8b%b1%e4%bc%9f%e8%be%be%e7%bb%99%e4%b8%96%e7%95%8c%e6%a8%a1%e5%9e%8b%e8%a1%a5%e7%89%a9%e7%90%86%e8%af%be%ef%bc%8c16b%e5%9c%a8%e5%9b%ba%e4%bd%93%e5%8a%9b%e5%ad%a6%e5%9c%ba%e6%99%af%e9%a2%84",
+      "source": "新智元",
+      "source_group": "中文科技媒体",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-31T00:04:04Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-029",
+      "title_zh": "突发：数学「大一统理论」或已被AI彻底攻克！",
+      "title_original": "突发：数学「大一统理论」或已被AI彻底攻克！",
+      "url": "https://aiera.com.cn/2026/12/31/other/admin/130431/%e7%aa%81%e5%8f%91%ef%bc%9a%e6%95%b0%e5%ad%a6%e3%80%8c%e5%a4%a7%e4%b8%80%e7%bb%9f%e7%90%86%e8%ae%ba%e3%80%8d%e6%88%96%e5%b7%b2%e8%a2%abai%e5%bd%bb%e5%ba%95%e6%94%bb%e5%85%8b%ef%bc%81",
+      "source": "新智元",
+      "source_group": "中文科技媒体",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-31T00:02:46Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-030",
+      "title_zh": "赶超Skydive！全球首个原生全双工Agent模型开源，国产AI竟能塞进iPad？",
+      "title_original": "赶超Skydive！全球首个原生全双工Agent模型开源，国产AI竟能塞进iPad？",
+      "url": "https://aiera.com.cn/2026/12/31/other/admin/130410/%e8%b5%b6%e8%b6%85skydive%ef%bc%81%e5%85%a8%e7%90%83%e9%a6%96%e4%b8%aa%e5%8e%9f%e7%94%9f%e5%85%a8%e5%8f%8c%e5%b7%a5agent%e6%a8%a1%e5%9e%8b%e5%bc%80%e6%ba%90%ef%bc%8c%e5%9b%bd%e4%ba%a7ai%e7%ab%9f",
+      "source": "新智元",
+      "source_group": "中文科技媒体",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-31T00:02:13Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-031",
+      "title_zh": "造Claude Code的人，已经不怎么用命令行了",
+      "title_original": "造Claude Code的人，已经不怎么用命令行了",
+      "url": "https://aiera.com.cn/2026/12/31/other/admin/130391/%e9%80%a0claude-code%e7%9a%84%e4%ba%ba%ef%bc%8c%e5%b7%b2%e7%bb%8f%e4%b8%8d%e6%80%8e%e4%b9%88%e7%94%a8%e5%91%bd%e4%bb%a4%e8%a1%8c%e4%ba%86",
+      "source": "新智元",
+      "source_group": "中文科技媒体",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-31T00:01:53Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-032",
+      "title_zh": "手搓硬件三件：AI 桌面小机器人 / 触觉旋钮 / 电子墨水屏手表，几十到几百元",
+      "title_original": "手搓硬件三件：AI 桌面小机器人 / 触觉旋钮 / 电子墨水屏手表，几十到几百元",
+      "url": "https://developer.aliyun.com/article/1809286",
+      "source": "阿里云开发者社区（AI）",
+      "source_group": "国内云厂商",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-30T16:00:00Z",
+      "also_reported": [],
+      "date_only": true
+    },
+    {
+      "id": "20261231-033",
+      "title_zh": "安卓开源工具DroidPod下载安装教程:闲置手机变AI Agent远程真机",
+      "title_original": "安卓开源工具DroidPod下载安装教程:闲置手机变AI Agent远程真机",
+      "url": "https://developer.aliyun.com/article/1809279",
+      "source": "阿里云开发者社区（AI）",
+      "source_group": "国内云厂商",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-30T16:00:00Z",
+      "also_reported": [],
+      "date_only": true
+    },
+    {
+      "id": "20261231-034",
+      "title_zh": "选 Spring AI 还是AgentScope ？或许搭配使用才是最优解",
+      "title_original": "选 Spring AI 还是AgentScope ？或许搭配使用才是最优解",
+      "url": "https://developer.aliyun.com/article/1809269",
+      "source": "阿里云开发者社区（AI）",
+      "source_group": "国内云厂商",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-30T16:00:00Z",
+      "also_reported": [],
+      "date_only": true
+    },
+    {
+      "id": "20261231-035",
+      "title_zh": "人不再看你，机器在查你：五层认知、三资产、四覆盖、四阶段，与个人 Agent 时代的 MTO",
+      "title_original": "人不再看你，机器在查你：五层认知、三资产、四覆盖、四阶段，与个人 Agent 时代的 MTO",
+      "url": "https://developer.aliyun.com/article/1809268",
+      "source": "阿里云开发者社区（AI）",
+      "source_group": "国内云厂商",
+      "category": "开源工具与 Agent",
+      "published_at": "2026-12-30T16:00:00Z",
+      "also_reported": [],
+      "date_only": true
+    },
+    {
+      "id": "20261231-036",
+      "title_zh": "材料厂商与机器人企业双向奔赴，轻量化材料规模化临界点或在2028年",
+      "title_original": "材料厂商与机器人企业双向奔赴，轻量化材料规模化临界点或在2028年",
+      "url": "https://36kr.com/newsflashes/4135395327747593",
+      "source": "36氪",
+      "source_group": "中文科技媒体",
+      "category": "AI+云计算/企业落地",
+      "published_at": "2026-12-31T00:37:35Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-037",
+      "title_zh": "8点1氪丨手机国补已在多个电商平台提前下架；警方回应鸿茅药酒官网被黑：未接到企业报警；全球程序员反击Anthropic",
+      "title_original": "8点1氪丨手机国补已在多个电商平台提前下架；警方回应鸿茅药酒官网被黑：未接到企业报警；全球程序员反击Anthropic",
+      "url": "https://36kr.com/p/4135387000366600",
+      "source": "36氪",
+      "source_group": "中文科技媒体",
+      "category": "AI+云计算/企业落地",
+      "published_at": "2026-12-31T00:13:27Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-038",
+      "title_zh": "国芯训国模！摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训",
+      "title_original": "国芯训国模！摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训",
+      "url": "https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC",
+      "source": "InfoQ 中文",
+      "source_group": "中文科技媒体",
+      "category": "AI+云计算/企业落地",
+      "published_at": "2026-12-30T20:30:14Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-039",
+      "title_zh": "AI 说“做完了”，客户凭什么付钱？",
+      "title_original": "AI 说“做完了”，客户凭什么付钱？",
+      "url": "https://www.infoq.cn/article/12btA4CoBaoxhuJI9O3j",
+      "source": "InfoQ 中文",
+      "source_group": "中文科技媒体",
+      "category": "AI+云计算/企业落地",
+      "published_at": "2026-12-30T17:16:40Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-040",
+      "title_zh": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
+      "title_original": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
+      "url": "https://www.infoq.cn/article/8xlyYhoZUpMfGU5ZyjFh",
+      "source": "InfoQ 中文",
+      "source_group": "中文科技媒体",
+      "category": "AI+云计算/企业落地",
+      "published_at": "2026-12-30T13:00:00Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-041",
+      "title_zh": "RoboSense发布全球最小空间相机SC1，已进入硅谷多家AI企业供应链｜最前线",
+      "title_original": "RoboSense发布全球最小空间相机SC1，已进入硅谷多家AI企业供应链｜最前线",
+      "url": "https://36kr.com/p/4134662244574726",
+      "source": "36氪",
+      "source_group": "中文科技媒体",
+      "category": "AI+云计算/企业落地",
+      "published_at": "2026-12-30T12:22:41Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-042",
+      "title_zh": "昔日废弃数据，明日AI资产：2027年，企业如何重新规划数据与人才？",
+      "title_original": "昔日废弃数据，明日AI资产：2027年，企业如何重新规划数据与人才？",
+      "url": "https://www.infoq.cn/article/jJ44jytQByUMHKpVbPk9",
+      "source": "InfoQ 中文",
+      "source_group": "中文科技媒体",
+      "category": "AI+云计算/企业落地",
+      "published_at": "2026-12-30T11:00:59Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-043",
+      "title_zh": "36氪首发丨按摩理疗机器人公司完成近亿元融资，启赋资本、金沙江创投等领投，已累计部署数百台",
+      "title_original": "36氪首发丨按摩理疗机器人公司完成近亿元融资，启赋资本、金沙江创投等领投，已累计部署数百台",
+      "url": "https://36kr.com/p/4134121137939972",
+      "source": "36氪",
+      "source_group": "中文科技媒体",
+      "category": "AI+云计算/企业落地",
+      "published_at": "2026-12-30T02:47:13Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-044",
+      "title_zh": "国产纯血GPU硬核突围！96GB光追神卡跑千亿AI，推理狂飙7倍",
+      "title_original": "国产纯血GPU硬核突围！96GB光追神卡跑千亿AI，推理狂飙7倍",
+      "url": "https://aiera.com.cn/2026/12/31/other/admin/130475/%e5%9b%bd%e4%ba%a7%e7%ba%af%e8%a1%80gpu%e7%a1%ac%e6%a0%b8%e7%aa%81%e5%9b%b4%ef%bc%8196gb%e5%85%89%e8%bf%bd%e7%a5%9e%e5%8d%a1%e8%b7%91%e5%8d%83%e4%ba%bfai%ef%bc%8c%e6%8e%a8%e7%90%86%e7%8b%82%e9%a3%997",
+      "source": "新智元",
+      "source_group": "中文科技媒体",
+      "category": "AI+云计算/企业落地",
+      "published_at": "2026-12-31T00:03:38Z",
+      "also_reported": []
+    },
+    {
+      "id": "20261231-045",
+      "title_zh": "GPU服务器租用怎么收费？阿里云GPU云服务器计费模式与选型策略全解析",
+      "title_original": "GPU服务器租用怎么收费？阿里云GPU云服务器计费模式与选型策略全解析",
+      "url": "https://developer.aliyun.com/article/1809294",
+      "source": "阿里云开发者社区（AI）",
+      "source_group": "国内云厂商",
+      "category": "AI+云计算/企业落地",
+      "published_at": "2026-12-30T16:00:00Z",
+      "also_reported": [],
+      "date_only": true
+    },
+    {
+      "id": "20261231-046",
+      "title_zh": "2026 AI运动姿态分析系统如何搭建？从智能识别到运动科学评估的完整方案",
+      "title_original": "2026 AI运动姿态分析系统如何搭建？从智能识别到运动科学评估的完整方案",
+      "url": "https://developer.aliyun.com/article/1809256",
+      "source": "阿里云开发者社区（AI）",
+      "source_group": "国内云厂商",
+      "category": "AI+云计算/企业落地",
+      "published_at": "2026-12-30T16:00:00Z",
+      "also_reported": [],
+      "date_only": true
+    }
+  ]
+}
